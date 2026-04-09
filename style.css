@@ -1,0 +1,21 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #e0f7fa; }
+header { background: #00acc1; color: white; padding: 1rem; }
+nav { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.5rem; font-weight: bold; }
+.menu { list-style: none; display: flex; gap: 20px; }
+.menu a { color: white; text-decoration: none; }
+main { max-width: 1000px; margin: 0 auto; padding: 1rem; }
+.hero { background: linear-gradient(135deg, #00acc1, #26c6da); color: white; padding: 3rem; border-radius: 20px; text-align: center; margin-bottom: 2rem; }
+.hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+.btn { display: inline-block; background: white; color: #00acc1; padding: 0.8rem 2rem; text-decoration: none; border-radius: 20px; font-weight: bold; }
+h2 { text-align: center; color: #00838f; margin-bottom: 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { background: white; padding: 1.5rem; border-radius: 15px; text-align: center; box-shadow: 0 3px 10px rgba(0,172,193,0.2); }
+.icon { font-size: 3rem; margin-bottom: 0.5rem; }
+.card h3 { color: #00838f; margin-bottom: 0.3rem; }
+.card p { color: #666; font-size: 0.9rem; margin-bottom: 1rem; }
+button { background: #00acc1; color: white; border: none; padding: 0.5rem 1.5rem; border-radius: 15px; cursor: pointer; }
+.features { display: flex; justify-content: center; gap: 30px; margin: 2rem 0; text-align: center; }
+.features span { font-size: 2rem; }
+footer { background: #00acc1; color: white; text-align: center; padding: 1rem; }
